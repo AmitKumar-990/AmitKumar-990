@@ -1,154 +1,43 @@
-
-<!-- ==================== HEADER ==================== -->
-
+<!-- AMIT KUMAR / PROFILE -->
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A5F,100:2563EB&height=230&section=header&text=AMIT%20KUMAR&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Think.%20Build.%20Ship.%20Repeat.&descAlignY=60&descSize=18" width="100%" />
-
-<a href="https://github.com/AmitKumar-990">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;MERN+Stack+Enthusiast;Exploring+Next.js;Turning+Ideas+Into+Digital+Experiences" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<p>
-  <a href="https://www.linkedin.com/in/amitgupta44/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/AmitKumar-990">
-    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:amitguptaaa99@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=AmitKumar-990&label=PROFILE+VIEWS&color=2563EB&style=flat-square" />
-
-</div>
-
-<br/>
-
-<!-- ==================== ABOUT ==================== -->
-
-## 01 / About Me
-
-I'm a passionate full-stack developer who enjoys transforming ideas into functional, intuitive and scalable web applications.
-
-```javascript
-const developer = {
-    name: "Amit Kumar",
-    location: "Mohali, India",
-    role: "MERN Stack Developer",
-
-    currentlyLearning: ["Next.js", "Advanced Full-Stack Development"],
-
-    interests: [
-        "Full-Stack Development",
-        "Scalable Web Applications",
-        "Modern Web Technologies"
-    ],
-
-    mindset: "Learn. Build. Improve. Repeat.",
-    funFact: "I turn coffee into code."
-};
-```
-
-<br/>
-
-<!-- ==================== TECH STACK ==================== -->
-
-## 02 / Tech Stack
-
-**Frontend**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-161B22?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css&logoColor=1572B6)
-
-**Backend & Database**
-
-![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![Express.js](https://img.shields.io/badge/Express.js-161B22?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=47A248)
-
-**Development Tools**
-
-![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
-
-<br/>
-
-<!-- ==================== PROJECTS ==================== -->
-
-## 03 / Selected Work
-
-| Project | Description |
-| :--- | :--- |
-| **🔗 Shortify** | A URL shortening application that makes long links simple and shareable. |
-| **📊 Quick-Pick** | A smart polling application for effortless voting and decision-making. |
-| **🍳 Quick.Make** | A smart recipe suggestion application to help users discover what to cook next. |
-
+  <img src="./assets/hero.svg" width="100%" alt="Amit Kumar — Full-stack developer, learning Next.js, based in Mohali, India" />
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/amitgupta44/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-101827?style=for-the-badge&logo=linkedin&logoColor=58E5DD" /></a>
+  <a href="mailto:amitguptaaa99@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-101827?style=for-the-badge&logo=gmail&logoColor=B1A4FF" /></a>
+  <a href="https://github.com/AmitKumar-990?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/PROJECTS-101827?style=for-the-badge&logo=github&logoColor=FFFFFF" /></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=AmitKumar-990&label=PROFILE+VIEWS&color=6356B8&style=for-the-badge" />
+</div>01 — About
+I'm a MERN stack developer based in Mohali, India. I enjoy turning ideas into practical products, building intuitive interfaces and exploring how the frontend and backend work together.
+- Currently exploring: Next.js and modern full-stack architecture.
+- Building: Web applications, developer tools and desktop experiments.
+- My approach: Learn by building, improve through iteration.
+02 — Selected work
+A collection of things I've built, from everyday web tools to desktop software.
 <div align="center">
-  <a href="https://github.com/AmitKumar-990?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Projects-2563EB?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</div>
+  <a href="https://github.com/AmitKumar-990/Shortify"><img src="./assets/shortify.svg" width="48%" alt="Shortify — URL shortener web app" /></a>
+  <a href="https://github.com/AmitKumar-990/Quick-Pick"><img src="./assets/quick-pick.svg" width="48%" alt="Quick-Pick — Polling and voting application" /></a>
+  <br/>
+  <a href="https://github.com/AmitKumar-990/Quick.Make"><img src="./assets/quick-make.svg" width="48%" alt="Quick.Make — Recipe suggestion web app" /></a>
+  <a href="https://github.com/AmitKumar-990/Slicr---Video-Clipping-tool"><img src="./assets/slicr.svg" width="48%" alt="Slicr — Video clipping web application" /></a>
+  <br/>
+  <a href="https://github.com/AmitKumar-990/Neon-Desktop-Assistant"><img src="./assets/neon.svg" width="48%" alt="Neon Desktop Assistant — Python desktop assistant" /></a>
+</div><div align="center">
+  <a href="https://github.com/AmitKumar-990?tab=repositories">Explore all repositories →</a>
+</div>03 — Technology stack
+Area	Technologies
+Frontend	<img src="https://skillicons.dev/icons?i=js,react,nextjs,html,css,tailwind&theme=dark" alt="JavaScript, React, Next.js, HTML, CSS, Tailwind CSS" height="44" />
+Backend & database	<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" alt="Node.js, Express, MongoDB" height="44" />
+Also exploring	<img src="https://skillicons.dev/icons?i=ts,py&theme=dark" alt="TypeScript, Python" height="44" />
 
-<br/>
 
-<!-- ==================== GITHUB STATS ==================== -->
-
-## 04 / GitHub Analytics
-
+04 — Activity
 <div align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AmitKumar-990&theme=tokyonight" />
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AmitKumar-990&theme=tokyonight" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AmitKumar-990&theme=tokyonight" />
-
-</div>
-
-<br/>
-
-<!-- ==================== CONTRIBUTIONS ==================== -->
-
-## 05 / Contribution Activity
-
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AmitKumar-990&theme=tokyonight" width="100%" alt="GitHub profile activity summary" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AmitKumar-990&bg_color=0d1117&color=b1a4ff&line=58e5dd&point=ffffff&area=true&hide_border=true" width="100%" alt="Recent GitHub contribution activity" />
+</div>05 — Let's connect
+I enjoy connecting with people who like building things and learning along the way. Reach me on LinkedIn or email.
 <div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AmitKumar-990&bg_color=0D1117&color=58A6FF&line=2563EB&point=FFFFFF&area=true&hide_border=true" />
-
-</div>
-
-<br/>
-
-<!-- ==================== CONNECT ==================== -->
-
-## 06 / Let's Connect
-
-I'm always interested in connecting with developers, exploring new opportunities and collaborating on interesting projects.
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/amitgupta44/">
-  <img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:amitguptaaa99@gmail.com">
-  <img src="https://img.shields.io/badge/Drop_a_Message-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<i>"Consistency over perfection. Progress over excuses."</i>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A5F,100:2563EB&height=120&section=footer" width="100%" />
-
+  <sub>DESIGN · DEVELOP · ITERATE</sub>
+  <br/>
+  <b>Always a work in progress. Just like good software.</b>
 </div>
